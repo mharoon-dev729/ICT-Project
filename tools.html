@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Tools | FASTive</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    :root {
+      --beige: #f7f2e7;
+      --olive: #414a37;
+      --light-brown: #dbc2a6;
+      --brown: #99744a;
+      --text-dark: #414a37;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--beige);
+      color: var(--text-dark);
+      padding-top: 80px; /* for fixed navbar */
+    }
+
+    /* Navbar */
+    .navbar {
+      background: var(--beige);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Hero Section */
+    .hero-ai {
+      min-height: 50vh;
+      background: var(--olive);
+      color: var(--beige);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 15px;
+      border-radius: 10px;
+      margin-bottom: 50px;
+    }
+
+    .hero-ai h1 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+
+    .hero-ai p {
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn-explore {
+      background: var(--beige);
+      color: var(--olive);
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      font-weight: 500;
+      transition: 0.3s ease;
+      text-decoration: none;
+    }
+
+    .btn-explore:hover {
+      background: var(--light-brown);
+      color: var(--olive);
+      font-weight: bold;
+      transform: scale(1.05);
+    }
+
+    /* Tools Section */
+    #tools h2 {
+      color: var(--brown);
+      font-weight: bold;
+      margin-bottom: 50px;
+    }
+
+    .tool-card {
+      background: var(--beige);
+      border-radius: 15px;
+      padding: 2rem;
+      border: 1px solid rgba(0,0,0,0.1);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      min-height: 270px;
+    }
+
+    .tool-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    }
+
+    .tool-card i {
+      font-size: 3rem;
+      color: var(--olive);
+      margin-bottom: 1rem;
+    }
+
+    .tool-card h5 {
+      margin-bottom: 0.7rem;
+      font-weight: bold;
+      color: var(--olive);
+    }
+
+    .tool-card p {
+      font-size: 0.95rem;
+      color: var(--text-dark);
+    }
+
+    footer {
+      background: var(--olive);
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-dark" href="index.html">FASTive</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link text-dark" href="index.html#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="index.html#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="index.html#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="plans.html">Plans</a></li>
+          <li class="nav-item ms-2"><a class="btn btn-outline-dark" href="login.html">Login / Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-ai">
+    <div class="container">
+      <h1>Explore Our AI Tools</h1>
+      <p>Powerful AI tools to assist you with text, image, video, audio, and coding tasks — optimized for students.</p>
+      <a class="btn btn-explore btn-lg" href="#tools">View Tools</a>
+    </div>
+  </header>
+
+  <!-- Tools Section -->
+  <section id="tools" class="py-5">
+    <div class="container">
+      <h2 class="text-center">Our AI Tools</h2>
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-md-4">
+          <div class="tool-card">
+            <i class="bi bi-file-text-fill"></i>
+            <h5>Text Analyzer</h5>
+            <p>Summarize notes, generate outlines, and get instant study help using AI-powered text analysis.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="tool-card">
+            <i class="bi bi-image-fill"></i>
+            <h5>Image Generator</h5>
+            <p>Create AI-generated images from text prompts for presentations, notes, or projects.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="tool-card">
+            <i class="bi bi-camera-video-fill"></i>
+            <h5>Video Maker</h5>
+            <p>Generate short AI-based videos or summarize lectures into concise clips automatically.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="tool-card">
+            <i class="bi bi-mic-fill"></i>
+            <h5>Audio Helper</h5>
+            <p>Convert text to audio, summarize lectures, or create study voice notes using AI.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="tool-card">
+            <i class="bi bi-terminal-fill"></i>
+            <h5>Code Helper</h5>
+            <p>Check, debug, and improve your code instantly with AI suggestions.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="tool-card">
+            <i class="bi bi-robot"></i>
+            <h5>AI Assistant</h5>
+            <p>Ask questions, get study guidance, or let AI recommend the best tool for your tasks.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <small>© 2025 FASTive · Built by Muhammad Haroon, Zohaib, and Arham Ahmed</small>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

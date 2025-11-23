@@ -1,0 +1,130 @@
+:root {
+  --beige: #F5F5DC;
+  --olive: #556B2F;
+  --brown: #99744A;
+  --light-brown: #DBC2A6;
+  --text-dark: #414A37;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--beige);
+  color: var(--text-dark);
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  background: var(--beige);
+  transition: 0.3s;
+}
+.navbar-scrolled {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+/* Hero */
+.hero {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 6rem 0 4rem 0;
+
+
+    background-image: 
+        linear-gradient(rgba(255, 253, 240, 0.85), rgba(255, 253, 240, 0.85)),
+        url('hero-bg.jpg');
+
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+
+/* Buttons */
+.btn-explore {
+  background-color: var(--olive);
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border: none;
+  transition: all 0.3s ease;
+}
+.btn-explore:hover {
+  background-color: var(--light-brown);
+  color: var(--olive);
+  font-weight: bold;
+  transform: scale(1.05);
+}
+
+/* Feature Cards */
+.feature-card, .animate-card {
+  background: rgba(85,107,47,0.05);
+  border-radius: 15px;
+  padding: 2rem;
+  border: 1px solid rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+  opacity: 0;
+  transform: translateY(30px);
+}
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Sections spacing */
+section {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+/* About Section */
+.bg-beige {
+  background: var(--beige);
+}
+.timeline li {
+  list-style: none;
+  margin-bottom: 2rem;
+}
+
+/* Footer */
+footer {
+  background: var(--olive);
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* Back-to-Top Button */
+#backToTop {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: var(--brown);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 20px;
+  display: none;
+  z-index: 999;
+  transition: background 0.3s, transform 0.3s;
+}
+#backToTop:hover {
+  background: var(--light-brown);
+  color: var(--olive);
+  transform: scale(1.1);
+}
+
+/*contact us*/
+.form-control:focus {
+    border-color: var(--olive);
+    box-shadow: 0 0 0 0.25rem rgba(116, 140, 112, 0.25); 
+}
+
+section.py-5 {
+    background-color: #fafafa; 
+}
